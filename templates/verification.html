@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SatheeAI - Verification</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="phone">
+
+    <div class="verification-page">
+
+        <!-- Header -->
+        <div class="top-bar">
+            <a href="/profile" class="back-btn">&#8592;</a>
+            <h2 class="app-name">SatheeAI</h2>
+        </div>
+
+        <h4 class="page-title">Verification</h4>
+
+        <h1>Complete Your Verification</h1>
+
+        <p class="subtitle">
+            Verify your identity to join a trusted and secure community.
+        </p>
+
+        <form action="/dashboard" method="GET">
+
+            <!-- Mobile Number -->
+            <label>Mobile Number</label>
+            <input type="text" value="+91 98765 XXXXX" readonly>
+
+            <!-- OTP -->
+            <label>OTP Verification</label>
+            <div class="otp-box">
+                <input type="text" placeholder="Enter OTP">
+                <button type="button" class="verify-btn">Verify OTP</button>
+            </div>
+
+            <!-- Government ID -->
+            <label>Government ID Verification</label>
+
+            <input type="file" accept=".jpg,.jpeg,.png,.pdf">
+
+            <small class="note">
+                Accepted: Aadhaar Card, Voter ID, Passport, Driving Licence
+            </small>
+
+            <!-- Face Verification -->
+            <label>Face Verification</label>
+
+            <div class="face-box">
+
+                <div class="face-preview">
+                    <video id="video" autoplay playsinline></video>
+            </div>
+
+                <button type="button" id="faceBtn" class="verify-btn">
+    Start Face Verification
+</button>
+
+<button type="button" id="captureBtn" class="verify-btn" style="display:none; margin-top:12px;">
+    Capture Photo
+</button>
+
+<p class="status">
+    Face not verified yet.
+</p>
+
+<canvas id="canvas" style="display:none;"></canvas>
+
+            </div>
+
+            <button class="continue-btn">
+                Finish Registration
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

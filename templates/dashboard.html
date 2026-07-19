@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SatheeAI - Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="phone">
+
+    <div class="dashboard-page">
+
+        <!-- Header -->
+
+        <div class="dashboard-header">
+
+            <div>
+                <h2>Hello, <span id="username">User</span> 👋</h2>
+                <p id="location">📍Fetching your location...</p>
+            </div>
+
+            <img src="{{ url_for('static', filename='images/profile.png') }}"
+                 class="profile-pic"
+                 alt="Profile">
+
+        </div>
+
+
+        <!-- Safety Score Card -->
+
+        <div class="safety-card safe">
+
+            <h3>Safety Score</h3>
+
+            <h1>92 / 100</h1>
+
+            <p>
+                Low reported incidents nearby.<br>
+                Well-lit area. Safe to travel.
+            </p>
+
+        </div>
+
+
+        <!-- Quick Actions -->
+
+        <h3 class="section-title">Quick Actions</h3>
+
+        <div class="quick-actions">
+
+            <a href="/iamout" class="action-btn green">
+                
+                <span>I Am Out</span>
+            </a>
+
+            <a href="/danger" class="action-btn orange">
+                
+                <span>I'm in Danger</span>
+            </a>
+
+            <a href="/emergency" class="action-btn red">
+                
+                <span>Emergency</span>
+            </a>
+
+        </div>
+
+
+        <!-- Bottom Navigation -->
+
+        <div class="bottom-nav">
+
+            <a href="/dashboard" class="active">
+                🏠
+                <small>Home</small>
+            </a>
+
+            <a href="/safePlaces">
+                📍
+                <small>Safe</small>
+            </a>
+
+            <a href="/routes">
+                🛣️
+                <small>Routes</small>
+            </a>
+
+            <a href="/community">
+                👥
+                <small>Community</small>
+            </a>
+
+            <a href="/profilepage">
+                👤
+                <small>Profile</small>
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+<script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+</body>
+</html>

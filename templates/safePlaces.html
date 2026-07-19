@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safe Places | SatheeAI</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/safePlaces.css') }}">
+</head>
+
+<body>
+
+    <div class="phone-container">
+
+    <header class="header">
+
+        <button class="back-btn">
+            ←
+        </button>
+
+        <h1 class="app-name">
+            SatheeAI
+        </h1>
+
+    </header>
+
+    <section class="top-section">
+
+        <div class="search-section">
+
+            <input
+                type="text"
+                id="searchBox"
+                placeholder="🔍 Search nearby safe places">
+
+        </div>
+
+        <h2 class="page-title">
+            Safe Places
+        </h2>
+
+    </section>
+
+    <main class="main-content">
+
+        <!-- Recommendation cards will come here -->
+    <h3 class="section-title">
+    AI Recommended Safe Places
+</h3>
+    <div class="place-card">
+
+    <div class="card-header">
+
+        <span class="rank-badge">
+            #1 Best Match
+        </span>
+
+        <span class="safety-score">
+            98%
+        </span>
+
+    </div>
+
+    <h3 class="place-name">
+        Central City Police Station
+    </h3>
+
+    <p class="distance">
+        0.8 km away
+    </p>
+
+    <div class="place-info">
+
+        <span class="status-badge">Open 24×7</span>
+
+        <span class="lighting-badge">Well Lit</span>
+
+        <span class="crowd-badge">Moderate Crowd</span>
+
+    </div>
+    <h4 class="ai-heading">
+    AI Recommendation
+</h4>
+    <p class="ai-reason">
+        Highly monitored area with CCTV coverage and frequent police patrols.
+    </p>
+
+    <button class="route-btn">
+        Safest Route
+    </button>
+
+</div>
+    </main>
+
+</div>
+
+    <script src="{{ url_for('static', filename='js/safePlaces.js') }}"></script>
+
+</body>
+
+</html>

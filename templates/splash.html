@@ -1,0 +1,40 @@
+<!-- templates/splash.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SatheeAI</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="phone">
+
+    <div class="splash-screen">
+
+        <div class="logo-box">
+            <img src="{{ url_for('static', filename='images/logo.png') }}" alt="SatheeAI Logo">
+        </div>
+
+        <h1>SatheeAI</h1>
+
+        <p>
+            Your AI Companion for
+            <br>
+            Safe & Confident Living
+        </p>
+
+        <a href="/profile" class="start-btn">
+            Get Started
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>
