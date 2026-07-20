@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community | SatheeAI</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/community.css') }}">
+</head>
+
+<body>
+
+<div class="phone-container">
+
+    <!-- Header -->
+    <header class="header">
+
+        <button class="back-btn">
+            ←
+        </button>
+
+        <h1 class="app-name">
+            SatheeAI
+        </h1>
+
+    </header>
+
+    <!-- Top Section -->
+    <section class="top-section">
+
+        <h2 class="page-title">
+            Your Community
+        </h2>
+         <a href="#" class="updates-btn">
+        Updates
+    </a>
+
+    </section>
+
+    <!-- Scrollable Content -->
+    <main class="main-content">
+
+        <div class="status-card">
+
+    <h3>👥 Community Status</h3>
+
+    <div class="status-chip green">
+        <span> 9 Active Members</span>
+    </div>
+
+    <div class="status-chip blue">
+        <span> 2 Verified Volunteers</span>
+    </div>
+
+    <div class="status-chip orange">
+        <span> Coverage: Within 2 km</span>
+    </div>
+
+    <div class="status-chip pink">
+        <span> Updated Just Now</span>
+    </div>
+
+</div>
+     <div class="help-card" id="helpCard">
+
+    <h3 id="helpTitle"> Someone Needs Help</h3>
+
+    <p class="help-text">
+        A nearby community member has requested immediate assistance.
+    </p>
+
+    <ul class="help-details">
+        <li id="status"><strong>Status:</strong> I'm in Danger</li>
+        <li id="distance"><strong>Distance:</strong> 500 m away</li>
+        <li id="eta"><strong>ETA:</strong> 4 min walk</li>
+    </ul>
+
+    <button class="help-btn" id="helpBtn">
+         Ready to Help
+    </button>
+    <button id="navigateBtn" style="display:none;">
+         Navigate
+    </button>
+</div>
+<div class="authority-row">
+
+    <button class="notify-btn police">
+         Notify Police & Share Location
+    </button>
+
+   <a href="tel:112" class="call-btn">📞</a>
+    </button>
+
+</div>
+
+<div class="authority-row">
+
+    <button class="notify-btn ambulance">
+         Notify Ambulance & Share Location
+    </button>
+
+    <a href="tel:108" class="call-btn">📞</a>
+    </button>
+
+</div>
+
+<div class="authority-row">
+
+    <button class="notify-btn women">
+         Notify Women Helpline
+    </button>
+
+    <a href="tel:181" class="call-btn">📞</a>
+    </button>
+
+</div>
+  
+<div class="volunteer-card">
+
+    <h3> Become a Verified Volunteer</h3>
+
+    <p>Help nearby women during emergencies.</p>
+
+    <a href="volunteer.html" class="volunteer-btn">
+        Register as Volunteer
+    </a>
+
+</div>
+
+        </main> 
+
+        <div class="bottom-nav">
+
+            <a href="/dashboard">
+                🏠
+                <small>Home</small>
+            </a>
+
+            <a href="/safePlaces" >
+                📍
+                <small>Safe</small>
+            </a>
+
+            <a href="/routes" >
+                🛣️
+                <small>Routes</small>
+            </a>
+
+            <a href="/community" class="active">
+                👥
+                <small>Community</small>
+            </a>
+
+            <a href="/profilepage">
+                👤
+                <small>Profile</small>
+            </a>
+
+        </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/community.js') }}"></script>
+
+</body>
+
+</html>

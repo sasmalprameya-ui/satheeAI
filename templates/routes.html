@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safe Routes | SatheeAI</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/routes.css') }}">
+</head>
+
+<body>
+
+<div class="phone-container">
+
+    <!-- Header -->
+    <header class="header">
+
+        <button class="back-btn">
+            ←
+        </button>
+
+        <h1 class="app-name">
+            SatheeAI
+        </h1>
+
+    </header>
+
+    <!-- Top Section -->
+    <section class="top-section">
+
+        <h2 class="page-title">
+            Safe Routes
+        </h2>
+
+    </section>
+
+    <!-- Scrollable Content -->
+    <main class="main-content">
+
+        <!-- Route Search -->
+
+<section class="route-search">
+
+    <div class="location-box">
+        <span>📍</span>
+        <div>
+            <h4>Current Location</h4>
+            <p>Auto-detected</p>
+        </div>
+    </div>
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="destination"
+            placeholder="Search destination">
+
+        <button id="analyseBtn">
+            Search
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- AI Analysis -->
+
+<section class="analysis-card" id="analysisCard">
+
+    <div class="analysis-header">
+
+        <span class="ai-icon">🤖</span>
+
+        <h3>AI Analysing Safest Routes...</h3>
+
+    </div>
+
+    <ul class="analysis-list">
+
+        <li>🌙 Time of day</li>
+
+        <li>💡 Street lighting</li>
+
+        <li>👥 Crowd density</li>
+
+        <li>🚔 Police patrol coverage</li>
+
+        <li>📹 CCTV coverage</li>
+
+        <li>🏥 Nearby emergency services</li>
+
+        <li>🛡️ Verified safe places</li>
+
+    </ul>
+
+</section>
+
+
+
+<!-- Route Options -->
+
+<section id="routeResults">
+
+    <div class="route-card recommended">
+
+        <div class="route-header">
+
+            <h3> Route A</h3>
+
+            <span class="route-badge">
+                AI Recommended
+            </span>
+
+        </div>
+
+        <div class="route-details">
+
+            <p><strong>Safety Score:</strong> 98%</p>
+
+            <p><strong>Distance:</strong> 2.1 km</p>
+
+            <p><strong>Estimated Time:</strong> 8 min</p>
+
+        </div>
+
+        <div class="route-highlights">
+
+            <h4>Safety Highlights</h4>
+
+            <ul>
+
+                <li> Well-lit roads</li>
+
+                <li> High pedestrian activity</li>
+
+                <li> CCTV coverage</li>
+
+                <li> Police patrol nearby</li>
+
+                <li> 3 verified safe places</li>
+
+            </ul>
+
+        </div>
+
+        <button class="navigate-btn">
+
+             Navigate
+
+        </button>
+
+    </div>
+
+    <div class="route-card alternative">
+
+    <div class="route-header">
+
+        <h3> Route B</h3>
+
+        <span class="route-badge alternative-badge">
+            Alternative
+        </span>
+
+    </div>
+
+    <div class="route-details">
+
+        <p><strong>Safety Score:</strong> 91%</p>
+
+        <p><strong>Distance:</strong> 1.8 km</p>
+
+        <p><strong>Estimated Time:</strong> 7 min</p>
+
+    </div>
+
+    <div class="route-highlights">
+
+        <h4>Key Safety Information</h4>
+
+        <ul>
+            <li> Moderate street lighting</li>
+            <li> Average crowd density</li>
+            <li> Limited CCTV coverage</li>
+            <li> Occasional police patrols</li>
+        </ul>
+
+    </div>
+
+    <button class="navigate-btn alternative-btn">
+         Navigate
+    </button>
+
+</div>
+
+<div class="route-card unsafe">
+
+    <div class="route-header">
+
+        <h3> Route C</h3>
+
+        <span class="route-badge unsafe-badge">
+            Not Recommended
+        </span>
+
+    </div>
+
+    <div class="route-details">
+
+        <p><strong>Safety Score:</strong> 62%</p>
+
+        <p><strong>Distance:</strong> 1.4 km</p>
+
+        <p><strong>Estimated Time:</strong> 5 min</p>
+
+    </div>
+
+    <div class="route-highlights">
+
+        <h4>Risk Indicators</h4>
+
+        <ul>
+            <li> Poor street lighting</li>
+            <li> Isolated area</li>
+            <li> No CCTV coverage</li>
+            <li> No nearby emergency services</li>
+        </ul>
+
+    </div>
+
+    <div class="warning-box">
+         AI Advises Against This Route
+    </div>
+
+</div>
+</section>
+
+      <!-- AI Safety Tips -->
+
+
+      <div class="ai-safety-card">
+
+    <div class="ai-safety-header">
+
+        <span class="ai-icon">🤖</span>
+
+        <h3 class="ai-safety-title">
+            AI Safety Tips
+        </h3>
+
+    </div>
+
+    <div class="tips-list">
+
+        <div class="tip-item">
+            💡 Stay on well-lit roads whenever possible.
+        </div>
+
+        <div class="tip-item">
+            🚶 Avoid isolated shortcuts, even if they are faster.
+        </div>
+
+        <div class="tip-item">
+            🚔 Police patrols are commonly active on Route A during this time.
+        </div>
+
+        <div class="tip-item">
+            🛡️ Verified safe places are available along your selected route.
+        </div>
+
+    </div>
+
+</div>
+
+    </main>
+
+    <div class="bottom-nav">
+
+            <a href="/dashboard">
+                🏠
+                <small>Home</small>
+            </a>
+
+            <a href="/safePlaces" >
+                📍
+                <small>Safe</small>
+            </a>
+
+            <a href="/routes" class="active">
+                🛣️
+                <small>Routes</small>
+            </a>
+
+            <a href="/community">
+                👥
+                <small>Community</small>
+            </a>
+
+            <a href="/profilepage">
+                👤
+                <small>Profile</small>
+            </a>
+
+        </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/routes.js') }}"></script>
+
+</body>
+
+</html>

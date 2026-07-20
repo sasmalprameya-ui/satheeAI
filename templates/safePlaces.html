@@ -57,7 +57,7 @@
         </span>
 
         <span class="safety-score">
-            98%
+            98% Safe
         </span>
 
     </div>
@@ -72,15 +72,15 @@
 
     <div class="place-info">
 
-        <span class="status-badge">Open 24×7</span>
+        <span class="badge-green">Open 24×7</span>
 
-        <span class="lighting-badge">Well Lit</span>
+        <span class="badge-yellow">Well Lit</span>
 
-        <span class="crowd-badge">Moderate Crowd</span>
+        <span class="badge-purple">Moderate Crowd</span>
 
     </div>
     <h4 class="ai-heading">
-    AI Recommendation
+    AI Insight
 </h4>
     <p class="ai-reason">
         Highly monitored area with CCTV coverage and frequent police patrols.
@@ -91,8 +91,190 @@
     </button>
 
 </div>
-    </main>
+    <div class="place-card">
 
+    <div class="card-header">
+        <span class="rank-badge"> #2 Recommended</span>
+        <span class="safety-score">97% Safe</span>
+    </div>
+
+    <h3 class="place-name">One Stop Centre</h3>
+
+    <p class="distance"> 1.3 km away</p>
+
+    <div class="place-info">
+        <span class="badge-pink">Women Support</span>
+        <span class="badge-yellow">Police Help</span>
+        <span class="badge-blue">Medical Care</span>
+    </div>
+
+    <h4 class="ai-heading">
+    AI Insight
+</h4>
+        <p class="ai-reason">
+            Government-supported centre offering police assistance,
+            legal aid, medical care and counseling under one roof.
+        </p>
+    
+
+    <button class="route-btn">
+         Safest Route
+    </button>
+
+</div>
+    
+    <div class="place-card">
+
+    <div class="card-header">
+        <span class="rank-badge"> #3 Recommended</span>
+        <span class="safety-score">96% Safe</span>
+    </div>
+
+    <h3 class="place-name">Community Health Centre</h3>
+
+    <p class="distance"> 1.1 km away</p>
+
+    <div class="place-info">
+        <span class="badge-green">Open 24×7</span>
+        <span class="badge-blue">Medical Assistance</span>
+        <span class="badge-yellow">Security Available</span>
+    </div>
+
+    <h4 class="ai-heading">
+    AI Insight
+</h4>
+        <p class="ai-reason">
+            Emergency medical support is available round the clock with
+            trained staff and secure premises.
+        </p>
+
+    <button class="route-btn">
+         Safest Route
+    </button>
+
+</div>
+
+    <div class="place-card">
+
+    <div class="card-header">
+        <span class="rank-badge">#4 Recommended</span>
+        <span class="safety-score">95% Safe</span>
+    </div>
+
+    <h3 class="place-name">Women's Support NGO</h3>
+
+    <p class="distance"> 1.6 km away</p>
+
+    <div class="place-info">
+        <span class="badge-pink">Women's Help</span>
+        <span class="badge-purple">Counseling</span>
+        <span class="badge-yellow">Legal Aid</span>
+    </div>
+
+    <h4 class="ai-heading">
+    AI Insight
+</h4>
+        <p class="ai-reason">
+            Verified NGO providing emergency shelter, counseling,
+            legal guidance and support for women in distress.
+        </p>
+    
+
+    <button class="route-btn">
+         Safest Route
+    </button>
+
+</div>
+
+    <div class="place-card">
+
+    <div class="card-header">
+        <span class="rank-badge">#5 Recommended</span>
+        <span class="safety-score">93% Safe</span>
+    </div>
+
+    <h3 class="place-name">Metro Station Security Help Desk</h3>
+
+    <p class="distance"> 1.9 km away</p>
+
+    <div class="place-info">
+        <span class="badge-blue">CCTV</span>
+        <span class="badge-yellow">Security Staff</span>
+        <span class="badge-purple">Public Area</span>
+    </div>
+
+    <h4 class="ai-heading">
+    AI Insight
+</h4>
+        <p class="ai-reason">
+            Well-monitored transit hub with continuous CCTV surveillance
+            and trained security personnel.
+        </p>
+    
+
+    <button class="route-btn">
+         Safest Route
+    </button>
+
+</div>
+    <div class="ai-summary-card">
+
+    <div class="ai-summary-header">
+        <span class="ai-icon">🤖</span>
+
+        <h3 class="ai-summary-title">
+            AI Safety Summary
+        </h3>
+    </div>
+
+    <p class="ai-summary-text">
+        Based on your current location and nearby verified safe places,
+        <strong>Central City Police Station</strong> is the safest recommended
+        destination. It offers 24×7 emergency assistance, verified public
+        safety services and the highest safety score among nearby locations.
+    </p>
+
+    <div class="confidence-box">
+        <span class="confidence-label">
+            Recommendation Confidence
+        </span>
+
+        <span class="confidence-score">
+            98%
+        </span>
+    </div>
+
+</div>
+
+    </main>
+<div class="bottom-nav">
+
+            <a href="/dashboard">
+                🏠
+                <small>Home</small>
+            </a>
+
+            <a href="/safePlaces" class="active">
+                📍
+                <small>Safe</small>
+            </a>
+
+            <a href="/routes">
+                🛣️
+                <small>Routes</small>
+            </a>
+
+            <a href="/community">
+                👥
+                <small>Community</small>
+            </a>
+
+            <a href="/profilepage">
+                👤
+                <small>Profile</small>
+            </a>
+
+        </div>
 </div>
 
     <script src="{{ url_for('static', filename='js/safePlaces.js') }}"></script>
