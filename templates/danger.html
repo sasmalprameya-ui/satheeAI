@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danger | SatheeAI</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/danger.css') }}">
+</head>
+
+<body>
+
+<div class="phone-container">
+
+    <!-- Header -->
+    <header class="header">
+
+        <a href="{{ url_for('dashboard') }}" class="back-btn">
+    ←
+</a>
+        </button>
+
+        <h1 class="app-name">
+            SatheeAI
+        </h1>
+
+    </header>
+
+    <!-- Top Section -->
+    <section class="top-section">
+
+        <h2 class="page-title">
+            Help Updates
+        </h2>
+         <!-- Ripple Animation -->
+    <div id="loadingScreen">
+
+        <div class="ripple-container">
+
+            <div class="ripple ripple1"></div>
+            <div class="ripple ripple2"></div>
+            <div class="ripple ripple3"></div>
+
+            <div class="request-circle">
+                <h3>Request<br>Sent</h3>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Help Status -->
+    <div id="statusCard" class="hidden">
+
+        <h2>🟠 Help Status</h2>
+
+        <div class="status-item">✅ Help Request Sent</div>
+        <div class="status-item">✅ Help Request Accepted</div>
+        <div class="status-item">✅ Nearby Community Members Notified</div>
+
+        <hr>
+
+        <div class="status-item"><strong> Responder:</strong> Sakshi Sharma</div>
+        <div class="status-item"><strong> Status:</strong> On the Way</div>
+        <div class="status-item"><strong> Estimated Arrival:</strong> 3 Minutes</div>
+
+
+        </div>
+
+<script src="{{ url_for('static', filename='js/danger.js') }}"></script>
+
+</body>
+
+</html>

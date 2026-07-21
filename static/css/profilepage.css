@@ -1,0 +1,226 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#fceef5;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.phone-container{
+    width:390px;
+    height:740px;
+    background:#FFF5FA;
+    border-radius:30px;
+    overflow-y:auto;
+    display:flex;
+    flex-direction:column;
+    border: 10px solid #1F1F1F;
+    box-shadow:0 8px 24px rgba(0,0,0,0.12);
+}
+
+.header{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    position:relative;
+    padding:18px 20px;
+    background:#ffffff;
+    border-bottom:1px solid #EEEEEE;
+}
+
+.back-btn{
+    position:absolute;
+    left:20px;
+    background:none;
+    border:none;
+    font-size:22px;
+    cursor:pointer;
+}
+
+.app-name{
+    font-size:22px;
+    font-weight:700;
+    color:#D63384;
+}
+
+.top-section{
+    background:#FFF5FA;
+    padding:20px;
+}
+
+.page-title{
+    font-size:26px;
+    font-weight:700;
+    color: #9C27B0;
+}
+
+/* ===========================
+   PROFILE PAGE
+=========================== */
+
+.profile-page{
+    padding:20px;
+}
+
+.profile-card{
+    background:#FFFFFF;
+    border:2px solid #E8D8FF;
+    border-radius:20px;
+    padding:24px 20px;
+    box-shadow:0 6px 16px rgba(0,0,0,0.08);
+}
+
+/* ===========================
+   PROFILE PHOTO
+=========================== */
+#profilePhoto {
+    width: 120px;
+    height: 120px;
+    min-width: 120px;
+    min-height: 120px;
+    max-width: 120px;
+    max-height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
+.profile-image-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-image-section img{
+    width:110px;
+    height:110px;
+    border-radius:50%;
+    object-fit:cover;
+    border:3px solid #F5A9C8;
+}
+
+.change-photo{
+    display:inline-block;
+    margin-top:12px;
+    color:#B0005A;
+    font-size:14px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+/* ===========================
+   PROFILE DETAILS
+=========================== */
+
+.info-item{
+    margin-bottom:20px;
+}
+
+.label{
+    display:block;
+    color:#777;
+    font-size:13px;
+    margin-bottom:5px;
+}
+
+.info-item span:last-child{
+    font-size:16px;
+    font-weight:600;
+    color:#222;
+    word-break:break-word;
+}
+
+/* ===========================
+   VERIFIED BADGES
+=========================== */
+
+.verified{
+    display:inline-block;
+    background:#EAF9EE;
+    color:#188038;
+    padding:7px 14px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:600;
+}
+
+/* ===========================
+   DIVIDER
+=========================== */
+
+.profile-card hr{
+    border:none;
+    border-top:1px solid #F2DCEC;
+    margin:24px 0;
+}
+
+/* ===========================
+   DROPDOWNS
+=========================== */
+
+details{
+    background:#FFF8FC;
+    border:1px solid #F3D6E5;
+    border-radius:14px;
+    margin-bottom:16px;
+    overflow:hidden;
+}
+
+summary{
+    padding:16px;
+    cursor:pointer;
+    font-size:15px;
+    font-weight:600;
+    color:#B0005A;
+    list-style:none;
+}
+
+summary::-webkit-details-marker{
+    display:none;
+}
+
+summary::after{
+    content:"▼";
+    float:right;
+    transition:0.3s;
+}
+
+details[open] summary::after{
+    transform:rotate(180deg);
+}
+
+details p{
+    padding:0 16px 16px;
+    color:#555;
+    font-size:14px;
+    line-height:1.6;
+    margin:0;
+}
+
+/* ===========================
+   LOGOUT BUTTON
+=========================== */
+
+#logoutBtn{
+    width:calc(100% - 32px);
+    margin:0 16px 16px;
+    padding:12px;
+    border:none;
+    border-radius:12px;
+    background:#B0005A;
+    color:#fff;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+#logoutBtn:hover{
+    background:#94004B;
+}

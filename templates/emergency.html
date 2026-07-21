@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danger | SatheeAI</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/emergency.css') }}">
+</head>
+
+<body>
+
+<div class="phone-container">
+
+    <!-- Header -->
+    <header class="header">
+
+        <a href="{{ url_for('dashboard') }}" class="back-btn">
+    ←
+</a>
+        </button>
+
+        <h1 class="app-name">
+            SatheeAI
+        </h1>
+
+    </header>
+
+    <!-- Top Section -->
+    <section class="top-section">
+
+        <h2 class="page-title">
+            Help Updates
+        </h2>
+
+        <div id="emergencyCard">
+
+    <h2>🔴 Emergency Alert</h2>
+
+    <div class="status-item">✅ Emergency Alert Sent</div>
+
+    <div class="status-item">✅ Trusted Contacts Notified</div>
+
+    <div class="status-item">✅ Nearby Community Alerted</div>
+
+    <div class="status-item">✅ Authorities Alerted</div>
+
+    <hr>
+
+    <p class="emergency-note">
+        Stay where you are if it is safe. Help has been notified.
+    </p>
+
+</div>
+
+        </div>
+
+
+</body>
+
+</html>

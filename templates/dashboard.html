@@ -24,7 +24,7 @@
                 <p id="location">📍Fetching your location...</p>
             </div>
 
-            <img src="{{ url_for('static', filename='images/profile.png') }}"
+            <img id="dashboardProfilePhoto" src="{{ url_for('static', filename='images/profile.png') }}"
                  class="profile-pic"
                  alt="Profile">
 
@@ -53,10 +53,10 @@
 
         <div class="quick-actions">
 
-            <a href="/iamout" class="action-btn green">
+            <button type="button" class="action-btn green">
                 
                 <span>I Am Out</span>
-            </a>
+            </button>
 
             <a href="/danger" class="action-btn orange">
                 

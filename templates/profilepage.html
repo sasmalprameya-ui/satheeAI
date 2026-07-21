@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About You | SatheeAI</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/profilepage.css') }}">
+</head>
+
+<body>
+
+<div class="phone-container">
+
+    <!-- Header -->
+    <header class="header">
+
+        <a href="{{ url_for('dashboard') }}" class="back-btn">
+    ←
+</a>
+        </button>
+
+        <h1 class="app-name">
+            SatheeAI
+        </h1>
+
+    </header>
+
+    <!-- Top Section -->
+    <section class="top-section">
+
+        <h2 class="page-title">
+            About You 
+        </h2>
+
+    </section>
+
+    <main class="profile-page">
+
+    <div class="profile-card">
+
+        <div class="profile-image-section">
+
+            <img id="profilePhoto"
+                 src="{{ url_for('static', filename='images/default_profile.png') }}"
+                 alt="Profile">
+
+            <label for="photoInput" class="change-photo">
+                📷 Change Photo
+            </label>
+
+            <input type="file"
+                   id="photoInput"
+                   accept="image/*"
+                   hidden>
+
+        </div>
+
+        <div class="info-item">
+            <span class="label">Name</span>
+            <span id="profileName"></span>
+        </div>
+
+        <div class="info-item">
+    <span class="label">Date of Birth</span>
+    <span id="profileDOB"></span>
+</div>
+
+<div class="info-item">
+    <span class="label">Gender</span>
+    <span id="profileGender"></span>
+</div>
+
+        <div class="info-item">
+            <span class="label">Phone</span>
+            <span id="profilePhone"></span>
+        </div>
+
+        <hr>
+
+        <div class="info-item">
+            <span class="label">Volunteer Status</span>
+            <span class="verified">✅ VERIFIED</span>
+        </div>
+
+        <div class="info-item">
+            <span class="label">Volunteer ID</span>
+            <span id="profileVolunteerId"></span>
+        </div>
+
+        <div class="info-item">
+            <span class="label">Assigned Region</span>
+            <span id="profileRegion"></span>
+        </div>
+
+        <hr>
+
+        <div class="info-item">
+            <span class="label">Government ID</span>
+            <span class="verified">✅ VERIFIED</span>
+        </div>
+
+        <div class="info-item">
+            <span class="label">Face Verification</span>
+            <span class="verified">✅ VERIFIED</span>
+        </div>
+
+        <hr>
+
+        <details>
+            <summary>About</summary>
+
+            <p>
+                SatheeAI is an AI-powered women's safety platform that helps users
+                stay safe through emergency assistance, verified volunteers,
+                safe routes and trusted community support.
+            </p>
+
+        </details>
+
+        <details>
+            <summary>Settings</summary>
+
+            <p>Notifications</p>
+            <p>Emergency Contacts</p>
+            <p>Language</p>
+
+        </details>
+
+        <details>
+            <summary>Logout</summary>
+
+            <button id="logoutBtn">
+                Logout
+            </button>
+
+        </details>
+
+    </div>
+
+</main>
+
+    </div>
+
+<script src="{{ url_for('static', filename='js/profilepage.js') }}"></script>
+
+</body>
+
+</html>

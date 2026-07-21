@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volunteer | SatheeAI</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/volunteer.css') }}">
+</head>
+
+<body>
+
+<div class="phone-container">
+
+    <!-- Header -->
+    <header class="header">
+
+        <a href="{{ url_for('community') }}" class="back-btn">
+    ←
+</a>
+        </button>
+
+        <h1 class="app-name">
+            SatheeAI
+        </h1>
+
+    </header>
+
+    <!-- Top Section -->
+    <section class="top-section">
+
+        <h2 class="page-title">
+            Resgister as Volunteer
+        </h2>
+
+    </section>
+
+    <!-- Scrollable Content -->
+    <main class="main-content">
+
+    <div class="volunteer-card">
+
+        <h3 class="card-title">
+            Become a Verified Volunteer
+        </h3>
+
+        <p class="card-text">
+            Join the SatheeAI Volunteer Network and help keep your community safe.
+            You'll receive alerts for nearby assistance requests based on your selected region.
+        </p>
+
+        <!-- Region -->
+
+        <label class="input-label">
+            Preferred State
+        </label>
+
+        <select id="state">
+            <option selected disabled>Select your state</option>
+            <option>West Bengal</option>
+            <option>Maharashtra</option>
+            <option>Karnataka</option>
+            <option>Delhi</option>
+            <option>Tamil Nadu</option>
+        </select>
+
+        <label class="input-label">
+            Preferred City
+        </label>
+
+        <input
+            type="text"
+            id="city"
+            placeholder="Enter your city">
+
+        <label class="input-label">
+            Preferred Area / Locality (Optional)
+        </label>
+
+        <input
+            type="text"
+            id="area"
+            placeholder="Enter your locality">
+
+        <!-- Declaration -->
+
+        <div class="declaration">
+
+            <label>
+                <input type="checkbox" id="safeResponse">
+                I will respond only when it is safe for me to do so.
+            </label>
+
+            <label>
+                <input type="checkbox" id="authority">
+                I will not impersonate any emergency service or government authority.
+            </label>
+
+            <label>
+                <input type="checkbox" id="truthfulInfo">
+                I agree to provide only genuine and verified information.
+            </label>
+
+            <label>
+                <input type="checkbox" id="misuse">
+                I understand that misuse of this platform may permanently revoke my volunteer status.
+            </label>
+
+            <label>
+                <input type="checkbox" id="terms">
+                I agree to the Community Guidelines and Terms of Use.
+            </label>
+
+        </div>
+
+        <button id="registerBtn">
+            Become a Verified Volunteer
+        </button>
+
+    </div>
+
+     <div class="volunteer-id-card" id="volunteerCard" style="display:none;">
+
+    <div class="shield-icon">🛡️</div>
+
+    <h2>SatheeAI</h2>
+    <h3>VERIFIED VOLUNTEER</h3>
+
+    <hr>
+
+    <div class="card-row">
+        <span class="label">Name</span>
+        <span class="value" id="volunteerName">User</span>
+    </div>
+
+    <div class="card-row">
+        <span class="label">Volunteer ID</span>
+        <span class="value" id="volunteerId">
+            SAT-V-2026-001248
+        </span>
+    </div>
+
+    <div class="card-row">
+        <span class="label">Assigned Region</span>
+        <span class="value" id="volunteerRegion">
+            Kolkata, West Bengal
+        </span>
+    </div>
+
+    <div class="card-row">
+        <span class="label">Status</span>
+
+        <span class="verified">
+            🟢 VERIFIED
+        </span>
+    </div>
+
+    <hr>
+
+    <p class="issued">
+        Verified by SatheeAI
+    </p>
+
+</div>
+
+</main>
+    </div>
+
+<script src="{{ url_for('static', filename='js/volunteer.js') }}"></script>
+
+</body>
+
+</html>
+
+
+        

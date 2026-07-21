@@ -1,0 +1,255 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#fceef5;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.phone-container{
+    width:390px;
+    height:740px;
+    background:#FFF5FA;
+    border-radius:30px;
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+    border: 10px solid #1F1F1F;
+    box-shadow:0 8px 24px rgba(0,0,0,0.12);
+}
+
+.header{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    position:relative;
+    padding:18px 20px;
+    background:#ffffff;
+    border-bottom:1px solid #EEEEEE;
+}
+
+.back-btn{
+    position:absolute;
+    left:20px;
+    background:none;
+    border:none;
+    font-size:22px;
+    cursor:pointer;
+}
+
+.app-name{
+    font-size:22px;
+    font-weight:700;
+    color:#D63384;
+}
+
+.top-section{
+    background:#FFF5FA;
+    padding:20px;
+}
+
+.page-title{
+    font-size:26px;
+    font-weight:700;
+    color: #9C27B0;
+}
+
+.main-content{
+    flex:1;
+    overflow-y:auto;
+    padding:0 20px 90px;
+}
+
+/* ===========================
+   COMMUNITY CHAT
+=========================== */
+
+.updates-feed{
+    flex:1;
+    overflow-y:auto;
+    padding:18px;
+    display:flex;
+    flex-direction:column;
+    gap:16px;
+    background:#F8ECF5;
+}
+
+/* Chat Alignment */
+
+.chat{
+    display:flex;
+    justify-content:flex-start;
+}
+
+/* Chat Bubble */
+
+.chat-bubble{
+    max-width:82%;
+    padding:14px 16px;
+    border-radius:18px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.08);
+}
+
+.user .chat-bubble{
+    background:#FFD6E8;
+    border:1px solid #F5A9C8;
+}
+
+.volunteer .chat-bubble{
+    background:#E8D8FF;
+    border:1px solid #CDB4FF;
+}
+
+/* User Bubble */
+
+.user .chat-bubble{
+    background:#FFD6E8;
+    border-bottom-left-radius:6px;
+}
+
+/* Volunteer Bubble */
+
+.volunteer .chat-bubble{
+    background:#E8D8FF;
+    border-bottom-right-radius:6px;
+}
+
+/* Badge */
+
+.user-type{
+    display:inline-block;
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:.4px;
+    padding:5px 10px;
+    border-radius:20px;
+    margin-bottom:10px;
+}
+
+/* User Badge */
+
+.user .user-type{
+    background:#FFEAF3;
+    color:#B0005A;
+}
+
+/* Volunteer Badge */
+
+.volunteer .user-type{
+    background:#F3EBFF;
+    color:#6D28D9;
+}
+
+/* Message */
+
+.chat-bubble p{
+    margin:0;
+    color:#2F2F2F;
+    font-size:15px;
+    line-height:1.6;
+}
+
+/* Time */
+
+.time{
+    display:block;
+    text-align:right;
+    margin-top:10px;
+    font-size:11px;
+    color:#555;
+}
+
+/* Scrollable Updates */
+
+.updates-feed{
+    flex:1;
+    overflow-y:auto;
+    padding:20px;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+/* Bottom Share Section */
+
+.share-update{
+    background:#ffffff;
+    border-top:1px solid #ececec;
+    padding:16px 20px;
+    box-shadow:0 -2px 8px rgba(0,0,0,0.05);
+}
+
+.share-update h3{
+    margin:0 0 12px;
+    font-size:18px;
+    color:#4B2E83;
+}
+
+.share-update textarea{
+    width:100%;
+    height: 46px;
+    min-height:46px;
+    max-height:180px;
+    padding:12px;
+    border:1px solid #d9d9d9;
+    border-radius:12px;
+    resize:none;
+    font-size:15px;
+    font-family:inherit;
+    outline:none;
+    box-sizing:border-box;
+}
+
+.share-update textarea:focus{
+    border-color:#C084FC;
+}
+
+.share-update button{
+    width:100%;
+    margin-top:12px;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:#C084FC;
+    color:white;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.share-update button:hover{
+    background:#A855F7;
+}
+
+.char-count{
+    margin:8px 0 12px;
+    text-align:right;
+    font-size:13px;
+    color:#777;
+}
+
+.input-wrapper{
+    position:relative;
+}
+
+#updateText{
+    width:100%;
+    padding:14px 16px 28px 16px;   /* extra bottom padding for counter */
+    border-radius:14px;
+}
+
+.char-count{
+    position:absolute;
+    right:14px;
+    bottom:10px;
+    font-size:11px;
+    color:#777;
+    pointer-events:none;
+}

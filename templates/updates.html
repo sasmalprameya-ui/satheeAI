@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Updates | SatheeAI</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/updates.css') }}">
+</head>
+
+<body>
+
+<div class="phone-container">
+
+    <!-- Header -->
+    <header class="header">
+
+        <a href="{{ url_for('community') }}" class="back-btn">
+    ←
+</a>
+        </button>
+
+        <h1 class="app-name">
+            SatheeAI
+        </h1>
+
+    </header>
+
+    <!-- Top Section -->
+    <section class="top-section">
+
+        <h2 class="page-title">
+            Community Updates
+        </h2>
+
+    </section>
+
+    <!-- Scrollable Content -->
+    <main class="main-content updates-feed">
+
+        <!-- Updates Feed -->
+
+    <!-- Chat 1 -->
+
+    <div class="chat user">
+
+        <div class="chat-bubble">
+
+            <span class="user-type">
+                🩷 VERIFIED USER
+            </span>
+
+            <p>
+                Streetlights near Gate 3 are not working properly.
+                Please avoid using the inner lane after 8 PM until they are repaired.
+            </p>
+
+            <span class="time">
+                Yesterday • 8:15 PM
+            </span>
+
+        </div>
+
+    </div>
+
+    <!-- Chat 2 -->
+
+    <div class="chat volunteer">
+
+        <div class="chat-bubble">
+
+            <span class="user-type volunteer-tag">
+                💜 VERIFIED VOLUNTEER
+            </span>
+
+            <p>
+                Police patrol has increased around the metro station.
+                The area is currently being monitored.
+            </p>
+
+            <span class="time">
+                Yesterday • 9:05 PM
+            </span>
+
+        </div>
+
+    </div>
+
+    <!-- Chat 3 -->
+
+    <div class="chat user">
+
+        <div class="chat-bubble">
+
+            <span class="user-type">
+                🩷 VERIFIED USER
+            </span>
+
+            <p>
+                A suspicious white car has been parked near the college back gate for almost two hours. Please stay alert while leaving campus.
+            </p>
+
+            <span class="time">
+                Today • 7:40 AM
+            </span>
+
+        </div>
+
+    </div>
+
+    <!-- Chat 4 -->
+
+    <div class="chat volunteer">
+
+        <div class="chat-bubble">
+
+            <span class="user-type volunteer-tag">
+                💜 VERIFIED VOLUNTEER
+            </span>
+
+            <p>
+                Volunteers have reached the location and informed local authorities. Please avoid spreading rumours and follow official updates.
+            </p>
+
+            <span class="time">
+                Today • 8:12 AM
+            </span>
+
+        </div>
+
+    </div>
+
+</main>
+
+
+        <!-- Share Update -->
+
+<section class="share-update">
+
+    <h3>Share an Update</h3>
+
+    <textarea
+        id="updateText"
+        placeholder="Share safety information with your community..."
+        maxlength="500"></textarea>
+    <span class="char-count">
+    <span id="charCount">0</span> / 500
+    </span>
+    <button id="postBtn">
+        Post Update
+    </button>
+
+</section>
+    
+    </div>
+
+<script src="{{ url_for('static', filename='js/updates.js') }}"></script>
+
+</body>
+
+</html>    

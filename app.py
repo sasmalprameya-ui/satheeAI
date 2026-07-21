@@ -30,6 +30,22 @@ def routes():
 def community():
     return render_template('community.html')
 
+@app.route('/updates')
+def updates():
+    return render_template('updates.html')
+
+@app.route('/volunteer')
+def volunteer():
+    return render_template('volunteer.html')
+
+@app.route('/profilepage')
+def profilepage():
+    return render_template('profilepage.html')
+
+@app.route("/danger")
+def danger():
+    return render_template("danger.html")                
+
 @app.route('/emergency')
 def emergency():
     return render_template('emergency.html')

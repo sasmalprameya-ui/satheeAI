@@ -42,3 +42,10 @@ if (locationText) {
     }
 
 }
+
+const dashboardPhoto = document.getElementById("dashboardProfilePhoto");
+const savedPhoto = localStorage.getItem("profilePhoto");
+
+if (dashboardPhoto && savedPhoto) {
+    dashboardPhoto.src = savedPhoto;
+}
